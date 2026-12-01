@@ -1,7 +1,7 @@
 {
   description = "A very basic flake";
   inputs = {
-    nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-26.11";
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-26.05";
     flake-utils = {
       url = "github:numtide/flake-utils";
