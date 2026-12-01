@@ -70,6 +70,12 @@
           ];
         });
 
+        nextcloud-client = prev.nextcloud-client.overrideAttrs (oldAttrs: {
+          buildInputs = oldAttrs.buildInputs ++ [
+            pkgs.kdePackages.kirigami
+          ];
+        });
+
         usbeehive = pkgs.callPackage ../../pkgs/rust/usbeehive.nix { };
       })
     ];

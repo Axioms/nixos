@@ -3,7 +3,7 @@
 {
   environment.systemPackages = with pkgs; [
     birdtray
-    #unstable.bitwarden-desktop # TODO: Use Stable
+    bitwarden-desktop # TODO: Use Stable
     deskflow
     jellyfin-desktop
     kdePackages.ark
@@ -15,7 +15,7 @@
     kdePackages.kmix
     qpwgraph
     nextcloud-client
-    #nvtopPackages.full
+    nvtopPackages.full
     proton-vpn
     unstable.sone
     unstable.streamcontroller
@@ -28,7 +28,7 @@
     unstable.wiremix
     jq
     unstable.grayjay
-    #unstable.obsidian # TODO: Use Stable
+    obsidian # TODO: Use Stable
     guvcview
     drawy
     kdePackages.kcalc
@@ -48,4 +48,5 @@
     };
   };
 
+  environment.etc."xdg/openvfs/config.json".source = "${pkgs.openvfs}/etc/xdg/openvfs/config.json";
 }
