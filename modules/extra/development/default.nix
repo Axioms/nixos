@@ -10,32 +10,31 @@
   nixpkgs.config.android_sdk.accept_license = true;
   environment.systemPackages = with pkgs; [
     android-tools
-    arduino-ide
     arduino-core
+    arduino-ide
     arduino-language-server
     bruno
+    deadnix
     filezilla
     git
     godot
-    kdePackages.isoimagewriter
     just
+    kdePackages.isoimagewriter
     meld
     nil
     niv
     nixd
     nixfmt
     octave
+    optnix
     postman
     qFlipper
+    rust-bin.stable.latest.default
+    rust-bin.stable.latest.rust-src
     scrcpy
     sdrpp
     solvespace
     unstable.hyprls
-    optnix
-    deadnix
-    #Rust
-    rust-bin.stable.latest.default
-    rust-bin.stable.latest.rust-src
   ];
   home-manager.users."${config.system.PrimaryUser}" = {
     programs = {

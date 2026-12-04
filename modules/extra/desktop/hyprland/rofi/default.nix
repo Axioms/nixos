@@ -25,15 +25,16 @@
       };
 
       settings.modes = [
-        "keys"
-        "filebrowser"
-        "emoji"
-        "games"
-        "nerdy"
         "calc"
-        "window"
         "drun"
+        "emoji"
+        "filebrowser"
+        "games"
+        "keys"
+        "nerdy"
         "run"
+        "window"
+      ];
         #{
         #  name = "vpn";
         #  path = lib.getExe pkgs.rofi-vpn;
@@ -49,14 +50,14 @@
       ];
 
       plugins = with pkgs; [
-        rofi-emoji
-        rofi-network-manager
-        rofi-games
-        rofi-vpn
-        rofi-bluetooth
-        rofi-nerdy
-        rofi-calc
         pwmenu
+        rofi-bluetooth
+        rofi-calc
+        rofi-emoji
+        rofi-games
+        rofi-nerdy
+        rofi-network-manager
+        rofi-vpn
       ];
     };
   };

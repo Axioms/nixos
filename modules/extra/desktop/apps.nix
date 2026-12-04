@@ -4,39 +4,52 @@
   environment.systemPackages = with pkgs; [
     birdtray
     bitwarden-desktop # TODO: Use Stable
+    cinny-desktop
+    cloudflare-speed-cli
     deskflow
+    distrobox
+    drawy
+    element-desktop
+    exfatprogs
+    fastfetch
+    fluffychat
+    gdk-pixbuf
+    guvcview
     jellyfin-desktop
+    jq
     kdePackages.ark
     kdePackages.filelight
+    kdePackages.kcalc
     kdePackages.kcmutils
+    kdePackages.kmix
     kdePackages.dolphin
+    linuxHeaders
     mission-center
     mpv
-    kdePackages.kmix
-    qpwgraph
+    ncdu
     nextcloud-client
     nvtopPackages.full
+    obsidian # TODO: Use Stable
+    p7zip
     proton-vpn
+    qpwgraph
+    sbctl
+    statix
+    statix
+    streamcontroller
+    syncthingtray
+    unrar
+    unstable.cloudflare-speed-cli
+    unstable.grayjay
+    unstable.openseachest
     unstable.sone
     unstable.streamcontroller
-    distrobox
-    syncthingtray
-    vesktop
-    #ventoy-bin-full
-    veracrypt
-    wl-clicker
     unstable.wiremix
-    jq
-    unstable.grayjay
-    obsidian # TODO: Use Stable
-    guvcview
-    drawy
-    kdePackages.kcalc
-    element-desktop
-    fluffychat
-    cinny-desktop
-    gdk-pixbuf
-    unstable.cloudflare-speed-cli
+    usbutils
+    usbeehive
+    veracrypt
+    vesktop
+    wl-clicker
   ];
 
   programs = {

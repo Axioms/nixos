@@ -53,31 +53,26 @@ in
             pkgs.steam;
 
         extraPackages = with pkgs; [
-          kdePackages.breeze-icons
-          kdePackages.breeze
-          gamescope
-          steam-devices-udev-rules
           dualsensectl
+          gdk-pixbuf
+          gamescope
+          kdePackages.breeze
+          kdePackages.breeze-icons
           lsfg-vk
           lsfg-vk-ui
-          gdk-pixbuf
+          steam-devices-udev-rules
         ];
-      };
-      appimage = {
-        enable = true;
-        binfmt = true;
-
       };
     };
 
     hardware.steam-hardware.enable = true;
     environment.systemPackages = with pkgs; [
-      unstable.protonup-qt
-      gamescope
-      steam-devices-udev-rules
       dualsensectl
+      gamescope
       lsfg-vk
       lsfg-vk-ui
+      steam-devices-udev-rules
+      unstable.protonup-qt
     ];
     systemd.services.steam-setuid = lib.mkIf config.steam.enable.vr {
       enable = true;

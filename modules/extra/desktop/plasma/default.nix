@@ -9,19 +9,18 @@
   services.desktopManager.plasma6.enableQt5Integration = true;
 
   environment.systemPackages = with pkgs; [
-    kdePackages.plasma-workspace
-    kdePackages.kdeplasma-addons
-    kdePackages.kservice
-    kdePackages.wallpaper-engine-plugin
-    kdePackages.sddm-kcm
+    kdePackages.baloo
+    kdePackages.baloo-widgets
     kdePackages.breeze
     kdePackages.breeze-gtk
     kdePackages.breeze-icons
-    kdePackages.xdg-desktop-portal-kde
     kdePackages.dolphin
     kdePackages.dolphin-plugins
-    kdePackages.baloo-widgets
-    kdePackages.baloo
+    kdePackages.kdeplasma-addons
+    kdePackages.kservice
+    kdePackages.plasma-workspace
+    kdePackages.sddm-kcm
+    kdePackages.wallpaper-engine-plugin
     kde-rounded-corners
     tela-icon-theme
   ];

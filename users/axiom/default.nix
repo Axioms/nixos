@@ -31,19 +31,18 @@
       extraGroups = [
         "audio"
         "docker"
-        "libvirt"
-        "plugdev"
-        "libvirt-qemu"
         "input"
         "kvm"
-        "qemu"
-        "wheel"
+        "libvirt"
+        "libvirt-qemu"
         "networkmanager"
         "pipewire"
+        "qemu"
+        "rtkit"
+        "sshuser"
         "tty"
         "usbmux"
-        "sshuser"
-        "rtkit"
+        "wheel"
       ];
     };
   };
