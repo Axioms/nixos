@@ -30,25 +30,26 @@
   boot = {
     initrd = {
       availableKernelModules = [
-        "ahci"
         "nvme"
-        "sd_mod"
-        "sr_mod"
-        "thunderbolt"
-        "usb_storage"
-        "usbhid"
-        "xhci_pci"
         "xhci_pci_renesas"
+        "thunderbolt"
+        "usbhid"
+        "usb_storage"
+        "sd_mod"
+        "ahci"
+        "xhci_pci"
+        "sr_mod"
       ];
       kernelModules = [
-        "cryptd"
-        "dm-snapshot"
-        "kvm"
-        "kvm_amd"
-        "vfio"
         "vfio-pci"
+        "vfio"
         "vfio_iommu_type1"
+        "kvm_amd"
+        "kvm"
+        "dm-snapshot"
+        "cryptd"
       ];
+
       luks.devices."luks-ccff488b-f9ae-4b7f-a78f-5083655bb5fe".device =
         "/dev/disk/by-uuid/ccff488b-f9ae-4b7f-a78f-5083655bb5fe";
     };
@@ -72,13 +73,21 @@
 
     extraModulePackages = [ config.boot.kernelPackages.kvmfr ];
     kernelParams = [
-      "loglevel=3"
+      #"amd_iommu=on"
+      #"iommu=pt"
+      #"intremap=no_x2apic_optout"
       "rootfstype=ext4"
-      "transparent_hugepage=never"
-      "udev.log_priority=3"
       "video=efifb:off"
+      "loglevel=3"
+      "udev.log_priority=3"
       "xhci_hcd.quirks=270336"
-    ];
+      "transparent_hugepage=never"
+      #"rd.driver.pre=vfio-pci"
+      #"pcie_acs_override=downstream,multifunction"
+      #"vfio-pci.ids=10de:2482,10de:228b,1912:0014"
+      #"ipv6.disable=1"
+      #"video=DP-3:1920x1080"
+      #"video=DP-1:3840x2160@120"
       #"video=HDMI-A-1:3840x2160@60"
       "amdgpu.lockup_timeout=1000"
       "amdgpu.noretry=0"
@@ -91,12 +100,11 @@
       fsType = "ext4";
     };
     "/boot" = {
-      fileSystems."/boot" = {
       device = "/dev/disk/by-uuid/6076-5A43";
       fsType = "vfat";
       options = [
-        "dmask=0077"
         "fmask=0077"
+        "dmask=0077"
       ];
     };
     "/mnt/data" = {

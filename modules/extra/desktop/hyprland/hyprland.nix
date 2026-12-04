@@ -50,7 +50,7 @@
         shared-mime-info
         unstable.waytator
         wl-clipboard
-      ];
+      ]
       ++ [
         inputs.hypr-dynamic-cursors.packages.${pkgs.stdenv.hostPlatform.system}.hypr-dynamic-cursors
       ];

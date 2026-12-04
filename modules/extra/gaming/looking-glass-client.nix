@@ -81,7 +81,7 @@
       "/dev/zero"
       "/dev/kvmfr0"
     ]
-'';
+  '';
 
   #  systemd.tmpfiles.rules = [
   #    "f /dev/shm/looking-glass 0660 ${config.system.PrimaryUser} qemu-libvirtd -"

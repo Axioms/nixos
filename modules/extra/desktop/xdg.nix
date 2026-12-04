@@ -43,35 +43,40 @@
 
       #FIXME: Undo When DeskFlow Works on Stable
       portal = {
+        config = {
           common = {
             default = [
-              "gnome"
-              "gtk"
               "hyprland"
               "kde"
+              "gtk"
+              "gnome"
             ];
           };
           common."org.freedesktop.impl.portal.Secret" = [ "kwallet" ];
           common."org.freedesktop.impl.portal.ScreenCast" = [ "hyprland" ];
+          common."org.freedesktop.impl.portal.Screenshot" = [ "hyprland" ];
+
           kde = {
             default = [
-              "gnome"
-              "gtk"
               "kde"
+              "gtk"
+              "gnome"
             ];
             "org.freedesktop.portal.FileChooser" = [ "kde" ];
             "org.freedesktop.portal.OpenURI" = [ "kde" ];
           };
         };
+
         extraPortals = [
-          "hyprland"
-          "kdePackages.kwallet"
-          "kdePackages.xdg-desktop-portal-kde"
-          "xdg-desktop-portal-gtk"
+          pkgs.kdePackages.kwallet
+          pkgs.kdePackages.xdg-desktop-portal-kde
+          pkgs.xdg-desktop-portal-gtk
+          inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.xdg-desktop-portal-hyprland
         ];
+        xdgOpenUsePortal = true;
         configPackages = [
-          "hyprland"
-          "kdePackages.plasma-workspace"
+          pkgs.kdePackages.plasma-workspace
+          inputs.hyprland.packages.${pkgs.stdenv.hostPlatform.system}.hyprland
         ];
       };
     };

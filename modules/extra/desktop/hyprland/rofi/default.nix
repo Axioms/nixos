@@ -35,19 +35,18 @@
         "run"
         "window"
       ];
-        #{
-        #  name = "vpn";
-        #  path = lib.getExe pkgs.rofi-vpn;
-        #}
-        #{
-        #  name = "bluetooth";
-        #  path = lib.getExe pkgs.rofi-bluetooth;
-        #}
-        #{
-        #  name = "Vol";
-        #  path = lib.getExe pkgs.pwmenu;
-        #}
-      ];
+      #{
+      #  name = "vpn";
+      #  path = lib.getExe pkgs.rofi-vpn;
+      #}
+      #{
+      #  name = "bluetooth";
+      #  path = lib.getExe pkgs.rofi-bluetooth;
+      #}
+      #{
+      #  name = "Vol";
+      #  path = lib.getExe pkgs.pwmenu;
+      #}
 
       plugins = with pkgs; [
         pwmenu
