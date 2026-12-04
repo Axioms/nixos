@@ -17,22 +17,22 @@
       PermitRootLogin = "no"; # "yes", "without-password", "prohibit-password", "forced-commands-only", "no"
       KexAlgorithms = [
         "-ecdh-sha2-nistp256"
+        "diffie-hellman-group14-sha256"
         "ecdh-sha2-nistp384"
         "ecdh-sha2-nistp521"
-        "diffie-hellman-group14-sha256"
       ];
 
       Ciphers = [
-        "chacha20-poly1305@openssh.com"
-        "aes256-gcm@openssh.com,aes256-ctr"
-        "aes192-ctr"
-        "aes128-gcm@openssh.com"
         "aes128-ctr"
+        "aes128-gcm@openssh.com"
+        "aes192-ctr"
+        "aes256-gcm@openssh.com,aes256-ctr"
+        "chacha20-poly1305@openssh.com"
       ];
 
       Macs = [
-        "hmac-sha2-512-etm@openssh.com"
         "hmac-sha2-256-etm@openssh.com"
+        "hmac-sha2-512-etm@openssh.com"
         "umac-128-etm@openssh.com"
       ];
     };
@@ -48,34 +48,34 @@
   programs.ssh = {
     kexAlgorithms = [
       "-ecdh-sha2-nistp256"
+      "diffie-hellman-group14-sha256"
       "ecdh-sha2-nistp384"
       "ecdh-sha2-nistp521"
-      "diffie-hellman-group14-sha256"
     ];
 
     ciphers = [
-      "chacha20-poly1305@openssh.com"
-      "aes256-gcm@openssh.com,aes256-ctr"
-      "aes192-ctr"
-      "aes128-gcm@openssh.com"
       "aes128-ctr"
+      "aes128-gcm@openssh.com"
+      "aes192-ctr"
+      "aes256-gcm@openssh.com,aes256-ctr"
+      "chacha20-poly1305@openssh.com"
     ];
 
     macs = [
-      "hmac-sha2-512-etm@openssh.com"
       "hmac-sha2-256-etm@openssh.com"
+      "hmac-sha2-512-etm@openssh.com"
       "umac-128-etm@openssh.com"
     ];
 
     hostKeyAlgorithms = [
-      "sk-ssh-ed25519-cert-v01@openssh.com"
-      "ssh-ed25519-cert-v01@openssh.com"
-      "rsa-sha2-512-cert-v01@openssh.com"
-      "rsa-sha2-256-cert-v01@openssh.com"
-      "sk-ssh-ed25519@openssh.com"
-      "ssh-ed25519"
-      "rsa-sha2-512"
       "rsa-sha2-256"
+      "rsa-sha2-256-cert-v01@openssh.com"
+      "rsa-sha2-512"
+      "rsa-sha2-512-cert-v01@openssh.com"
+      "sk-ssh-ed25519"
+      "sk-ssh-ed25519-cert-v01@openssh.com"
+      "ssh-ed25519"
+      "ssh-ed25519-cert-v01@openssh.com"
     ];
 
     extraConfig = ''

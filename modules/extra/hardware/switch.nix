@@ -3,8 +3,8 @@
 {
 
   environment.systemPackages = with pkgs; [
-    ns-usbloader
     fusee-nano
+    ns-usbloader
   ];
 
   services.udev.enable = true;

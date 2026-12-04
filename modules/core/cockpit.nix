@@ -18,8 +18,8 @@
     environment.systemPackages = with pkgs; [
       btrfs-progs
       cockpit
-      udisks2
       networkmanager
+      udisks2
     ];
     services.cockpit = {
       enable = true;

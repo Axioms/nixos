@@ -20,15 +20,15 @@
     initrd = {
       availableKernelModules = [
         "ahci"
-        "xhci_pci"
-        "virtio_pci"
-        "virtio_scsi"
         "sr_mod"
         "virtio_blk"
+        "virtio_pci"
+        "virtio_scsi"
+        "xhci_pci"
       ];
       kernelModules = [
-        "dm-snapshot"
         "cryptd"
+        "dm-snapshot"
       ];
     };
     kernelModules = [ ];

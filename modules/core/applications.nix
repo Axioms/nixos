@@ -4,21 +4,21 @@
   environment.systemPackages = with pkgs; [
     btop
     curl
-    fastfetch
-    sbctl
-    vulnix
-    linuxHeaders
-    ncdu
-    nvd
-    nix-output-monitor
-    statix
-    usbutils
-    statix
-    p7zip
-    unrar
     exfatprogs
-    usbeehive
+    fastfetch
+    linuxHeaders
     multipath-tools
+    ncdu
+    nix-output-monitor
+    nvd
+    p7zip
+    sbctl
+    statix
+    statix
+    unrar
     unstable.openseachest
+    usbutils
+    usbeehive
+    vulnix
   ];
 }

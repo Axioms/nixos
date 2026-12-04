@@ -18,19 +18,17 @@
           enableUpdateCheck = false;
 
           extensions = with pkgs.vscode-marketplace; [
-            jnoortheen.nix-ide
-            eamodio.gitlens
-            tinkertrain.theme-panda
             christian-kohler.path-intellisense
+            docker.docker
+            eamodio.gitlens
             fanaticpythoner.better-todo-tree
-            ewen-lbh.vscode-hyprls
             fireblast.hyprlang-vscode
+            grafana.grafana-alloy
+            jnoortheen.nix-ide
             nefrob.vscode-just-syntax
-            dlasagno.rasi
             pkief.material-icon-theme
             sumneko.lua
-            docker.docker
-            grafana.grafana-alloy
+            tinkertrain.theme-panda
           ];
 
           userSettings = {
@@ -58,12 +56,12 @@
             "better-todo-tree.general.showActivityBarBadge" = true;
             "better-todo-tree.highlights.useColourScheme" = true;
             "better-todo-tree.general.tags" = [
-              "BUG"
-              "HACK"
-              "FIXME"
-              "TODO"
               "[ ]"
               "[x]"
+              "BUG"
+              "FIXME"
+              "HACK"
+              "TODO"
               "wait"
             ];
             "workbench.settings.showAISearchToggle" = false;
