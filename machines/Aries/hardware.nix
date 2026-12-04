@@ -30,11 +30,11 @@
     initrd = {
       availableKernelModules = [
         "nvme"
-        "xhci_pci"
+        "sd_mod"
         "thunderbolt"
         "uas"
         "usb_storage"
-        "sd_mod"
+        "xhci_pci"
       ];
       kernelModules = [ ];
       luks.devices."luks-36bd6fb7-a9d0-443b-9fa1-2a3bb03843c7".device =
@@ -51,8 +51,8 @@
     device = "/dev/disk/by-uuid/A464-6D14";
     fsType = "vfat";
     options = [
-      "fmask=0077"
       "dmask=0077"
+      "fmask=0077"
     ];
   };
 

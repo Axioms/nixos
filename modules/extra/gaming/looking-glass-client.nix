@@ -72,12 +72,16 @@
 
   virtualisation.libvirt.qemu.verbatimConfig = ''
     cgroup_device_acl = [
-        "/dev/null", "/dev/full", "/dev/zero",
-        "/dev/random", "/dev/urandom",
-        "/dev/ptmx", "/dev/kvm",
-        "/dev/kvmfr0"
+      "/dev/full"
+      "/dev/kvm"
+      "/dev/null"
+      "/dev/ptmx"
+      "/dev/random"
+      "/dev/urandom"
+      "/dev/zero"
+      "/dev/kvmfr0"
     ]
-  '';
+'';
 
   #  systemd.tmpfiles.rules = [
   #    "f /dev/shm/looking-glass 0660 ${config.system.PrimaryUser} qemu-libvirtd -"

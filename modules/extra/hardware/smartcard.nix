@@ -8,9 +8,9 @@
     yubico-pam
     yubico-piv-tool
     yubihsm-shell
+    yubikey-touch-detector
     yubioath-flutter
     #yubikey-manager-qt
     #yubikey-personalization-gui
-    yubikey-touch-detector
   ];
 }

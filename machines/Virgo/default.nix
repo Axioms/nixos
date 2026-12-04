@@ -17,6 +17,7 @@
     ../../modules/core
     ../../modules/core/metrics
     ../../modules/extra/alien.nix
+    ../../modules/extra/appimage.nix
     ../../modules/extra/kitty
     ../../modules/extra/libvirt
     ../../modules/extra/docker.nix
@@ -127,10 +128,10 @@
   };
 
   tailscale.extraSetFlags = [
-    "--ssh"
     "--accept-dns=false"
     "--login-server=https://tailscale.axioms.dev"
     "--operator=${config.system.PrimaryUser}"
+    "--ssh"
   ];
 
   system.stateVersion = "25.05"; # Did you read the comment?

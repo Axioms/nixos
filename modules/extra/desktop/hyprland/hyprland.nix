@@ -31,27 +31,26 @@
     environment.systemPackages =
       with pkgs;
       [
-        libsForQt5.qt5ct
-        kdePackages.qt6ct
-        nwg-look
-        networkmanagerapplet
-        wl-clipboard
-        kdePackages.kdeconnect-kde
-        rose-pine-hyprcursor
-        ddcutil
-        xdg-desktop-portal-wlr
         cliphist
+        ddcui
+        ddcutil
+        ddcutil
+        ddcutil-service
         grimblast
-        shared-mime-info
         hyprpolkitagent
         hyprpwcenter
         hyprsysteminfo
-        ddcui
-        ddcutil
-        ddcutil-service
-        unstable.waytator
+        kdePackages.kdeconnect-kde
+        kdePackages.qt6ct
         libnotify
-      ]
+        libsForQt5.qt5ct
+        networkmanagerapplet
+        nwg-look
+        rose-pine-hyprcursor
+        shared-mime-info
+        unstable.waytator
+        wl-clipboard
+      ];
       ++ [
         inputs.hypr-dynamic-cursors.packages.${pkgs.stdenv.hostPlatform.system}.hypr-dynamic-cursors
       ];
