@@ -67,7 +67,7 @@ let
 in
 {
 
-  disabledModules = [ "virtualisation/libvirt.nix" ];
+  disabledModules = [ "virtualisation/libvirtd.nix" ];
 
   boot.extraModprobeConfig = "options kvm_amd nested=1";
   imports = [

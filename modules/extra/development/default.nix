@@ -33,6 +33,7 @@
     unstable.hyprls
     optnix
     deadnix
+    opencode
     #Rust
     rust-bin.stable.latest.default
     rust-bin.stable.latest.rust-src

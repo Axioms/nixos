@@ -1,8 +1,8 @@
 {
   description = "A very basic flake";
   inputs = {
-    nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-26.11";
-    nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-26.11";
     flake-utils = {
       url = "github:numtide/flake-utils";
     };
@@ -29,7 +29,7 @@
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
     home-manager-stable = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
     home-manager-unstable = {
@@ -106,7 +106,7 @@
       formatter.x86_64-linux = inputs.nixpkgs-stable.legacyPackages.x86_64-linux.nixfmt-tree;
 
       nixosConfigurations = {
-        vm = inputs.nixpkgs-unstable.lib.nixosSystem {
+        vm = inputs.nixpkgs-stable.lib.nixosSystem {
           system = "x86_64-linux";
           specialArgs = {
             inherit inputs outputs self;
@@ -117,13 +117,13 @@
             lanzaboote.nixosModules.lanzaboote
             agenix.nixosModules.default
             agenix-rekey.nixosModules.default
-            inputs.home-manager-unstable.nixosModules.home-manager
+            inputs.home-manager-stable.nixosModules.home-manager
             inputs.nix-index-database.nixosModules.default
             { programs.nix-index-database.comma.enable = true; }
           ];
         };
 
-        Virgo = inputs.nixpkgs-unstable.lib.nixosSystem {
+        Virgo = inputs.nixpkgs-stable.lib.nixosSystem {
           system = "x86_64-linux";
           specialArgs = {
             inherit inputs outputs self;
@@ -134,7 +134,7 @@
             lanzaboote.nixosModules.lanzaboote
             agenix.nixosModules.default
             agenix-rekey.nixosModules.default
-            inputs.home-manager-unstable.nixosModules.home-manager
+            inputs.home-manager-stable.nixosModules.home-manager
             inputs.nix-index-database.nixosModules.default
             { programs.nix-index-database.comma.enable = true; }
             inputs.vscode-server.nixosModules.default
@@ -144,7 +144,7 @@
           ];
         };
 
-        Aries = inputs.nixpkgs-unstable.lib.nixosSystem {
+        Aries = inputs.nixpkgs-stable.lib.nixosSystem {
           system = "x86_64-linux";
           specialArgs = {
             inherit inputs outputs self;
@@ -155,7 +155,7 @@
             lanzaboote.nixosModules.lanzaboote
             agenix.nixosModules.default
             agenix-rekey.nixosModules.default
-            inputs.home-manager-unstable.nixosModules.home-manager
+            inputs.home-manager-stable.nixosModules.home-manager
             inputs.nix-index-database.nixosModules.default
             { programs.nix-index-database.comma.enable = true; }
           ];
