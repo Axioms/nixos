@@ -625,11 +625,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1796822235,
-        "narHash": "sha256-EVnAvuicg7bBzpEoRdkElKEq/2lROaGe/Y9LCFNoDm4=",
+        "lastModified": 1796846408,
+        "narHash": "sha256-QBJVshC2z9Q6GpUrt8FfSDA9ypU/42FJy6lPAwDLETQ=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "31a1bc95f0ea69e4346ab250964af92a0aac57e8",
+        "rev": "fca078ad89be1ae58bd02b8d10353223eca8b18c",
         "type": "github"
       },
       "original": {
@@ -1083,11 +1083,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1796465000,
-        "narHash": "sha256-XLk/3XG8HewsCup96zvoSelliDgIY5J/uQJTBHFRLLk=",
+        "lastModified": 1796759870,
+        "narHash": "sha256-VOpY2+ZkjM73wWLzA8h/wH6K6oCNd0xkPz/pTEQ4uPE=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "c8885d2a398f53541d10ffc942829889bb43c941",
+        "rev": "4d32be5ef474bfdd57d7074c70e61e1f029b62af",
         "type": "github"
       },
       "original": {
@@ -1502,11 +1502,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795131994,
-        "narHash": "sha256-Tb+yQptom1ZZLVmIDjXwXy6rflQ1WP+FhLFveQzPXIE=",
+        "lastModified": 1796860742,
+        "narHash": "sha256-+8DbcW4fwBohFZ8KkMo+7yczqmSYlS428vKZbtxAJsU=",
         "ref": "refs/heads/master",
-        "rev": "b789a886eea641bf7d9ec455e722fcef95edaf4a",
-        "revCount": 165,
+        "rev": "f06f48537c2f7660afda44ea27837e550b3d789d",
+        "revCount": 172,
         "type": "git",
         "url": "https://codeberg.org/PierreBorine/vintagestory-nix"
       },
@@ -1596,11 +1596,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796783385,
+        "lastModified": 1796851838,
         "narHash": "sha256-MJUrce5yX8crZJeCWriCmWx2KjRMkcW1z0jvgNGBxBU=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "8e7442c057db097f2b405d91f239ba9acef4a0b3",
+        "rev": "b0dbb6b4c5bf1e5b65eb93d76070d3069fead557",
         "type": "github"
       },
       "original": {
