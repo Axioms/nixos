@@ -44,7 +44,7 @@
       inputs.hyprland.follows = "hyprland"; # to make sure that the plugin is built for the correct version of hyprland
     };
     hytale = {
-      url = "github:swagtop/hytale-flake";
+      url = "github:JPyke3/hytale-launcher-nix";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
     };
     lanzaboote = {
