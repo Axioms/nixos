@@ -76,6 +76,10 @@
           ];
         });
 
+        # syncthingtray 2.1.7 fails ConnectionTests::testConnection at build time
+        # on nixos-26.11 (NixOS/nixpkgs#599673). Drop once nixpkgs builds it again.
+        syncthingtray = prev.syncthingtray.overrideAttrs { doCheck = false; };
+
         usbeehive = pkgs.callPackage ../../pkgs/rust/usbeehive.nix { };
       })
     ];
