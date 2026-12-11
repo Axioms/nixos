@@ -106,60 +106,10 @@
       formatter.x86_64-linux = inputs.nixpkgs-stable.legacyPackages.x86_64-linux.nixfmt-tree;
 
       nixosConfigurations = {
-        vm = inputs.nixpkgs-stable.lib.nixosSystem {
-          system = "x86_64-linux";
-          specialArgs = {
-            inherit inputs outputs self;
-          };
-          modules = [
-            ./machines/Vm
-            ./modules/core/age/age.nix
-            lanzaboote.nixosModules.lanzaboote
-            agenix.nixosModules.default
-            agenix-rekey.nixosModules.default
-            inputs.home-manager-stable.nixosModules.home-manager
-            inputs.nix-index-database.nixosModules.default
-            { programs.nix-index-database.comma.enable = true; }
-          ];
-        };
-
-        Virgo = inputs.nixpkgs-stable.lib.nixosSystem {
-          system = "x86_64-linux";
-          specialArgs = {
-            inherit inputs outputs self;
-          };
-          modules = [
-            ./machines/Virgo
-            ./modules/core/age/age.nix
-            lanzaboote.nixosModules.lanzaboote
-            agenix.nixosModules.default
-            agenix-rekey.nixosModules.default
-            inputs.home-manager-stable.nixosModules.home-manager
-            inputs.nix-index-database.nixosModules.default
-            { programs.nix-index-database.comma.enable = true; }
-            inputs.vscode-server.nixosModules.default
-            (_: {
-              services.vscode-server.enable = true;
-            })
-          ];
-        };
-
-        Aries = inputs.nixpkgs-stable.lib.nixosSystem {
-          system = "x86_64-linux";
-          specialArgs = {
-            inherit inputs outputs self;
-          };
-          modules = [
-            ./machines/Aries
-            ./modules/core/age/age.nix
-            lanzaboote.nixosModules.lanzaboote
-            agenix.nixosModules.default
-            agenix-rekey.nixosModules.default
-            inputs.home-manager-stable.nixosModules.home-manager
-            inputs.nix-index-database.nixosModules.default
-            { programs.nix-index-database.comma.enable = true; }
-          ];
-        };
+        Aries = ./machines/Aries;
+        Gemini = ./machines/Gagenix;
+        vm = ./machines/vm;
+        Virgo = ./machines/Virgo;
       };
       agenix-rekey = inputs.agenix-rekey.configure {
         userFlake = self;
