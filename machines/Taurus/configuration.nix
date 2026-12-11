@@ -28,9 +28,6 @@ in
 
   systemd.targets.multi-user.enable = true;
 
-  networking.hostName = vars.hostname;
-  networking.networkmanager.enable = true;
-
   time.timeZone = vars.timezone;
   i18n.defaultLocale = vars.locale;
 
@@ -77,8 +74,11 @@ in
 
   # Disable autologin.
   services.getty.autologinUser = null;
-  networking.firewall.allowedTCPPorts = [ 22 ];
-
+  networking = {
+    hostName = vars.hostname;
+    firewall.allowedTCPPorts = [ 22 ];
+    networkmanager.enable = true;
+  };
   # Disable documentation for minimal install.
   documentation.enable = false;
   system.stateVersion = "24.11";

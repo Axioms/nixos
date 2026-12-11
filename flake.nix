@@ -106,10 +106,10 @@
       formatter.x86_64-linux = inputs.nixpkgs-stable.legacyPackages.x86_64-linux.nixfmt-tree;
 
       nixosConfigurations = {
-        Aries = ./machines/Aries;
-        Gemini = ./machines/Gagenix;
-        vm = ./machines/vm;
-        Virgo = ./machines/Virgo;
+        Aries = import ./machines/Aries { inherit self outputs inputs; };
+        Gemini = import ./machines/Gagenix { inherit self outputs inputs; };
+        vm = import ./machines/vm { inherit self outputs inputs; };
+        Virgo = import ./machines/Virgo { inherit self outputs inputs; };
       };
       agenix-rekey = inputs.agenix-rekey.configure {
         userFlake = self;
