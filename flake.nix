@@ -25,6 +25,9 @@
       url = "github:Lyndeno/apple-fonts.nix";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
+    flake-utils = {
+      url = "github:numtide/flake-utils";
+    };
     home-manager-stable = {
       url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs-stable";
