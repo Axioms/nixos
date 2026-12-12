@@ -3,9 +3,6 @@
   inputs = {
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-26.11";
-    flake-utils = {
-      url = "github:numtide/flake-utils";
-    };
     bongocat = {
       url = "github:furudbat/wayland-vpets";
       inputs.nixpkgs.follows = "nixpkgs-stable";
@@ -66,10 +63,6 @@
     nixvirt = {
       url = "https://flakehub.com/f/AshleyYakeley/NixVirt/*.tar.gz";
       inputs.nixpkgs.follows = "nixpkgs-unstable";
-    };
-    mochi-desktop = {
-      url = "github:miflow13/mochi-desktop";
-      flake = false;
     };
     nix-vscode-extensions = {
       url = "github:nix-community/nix-vscode-extensions";
