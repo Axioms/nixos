@@ -107,7 +107,8 @@
 
       nixosConfigurations = {
         Aries = import ./machines/Aries { inherit self outputs inputs; };
-        Gemini = import ./machines/Gagenix { inherit self outputs inputs; };
+        Gemini = import ./machines/Gemini { inherit self outputs inputs; };
+        Taurus = import ./machines/Taurus { inherit self outputs inputs; };
         vm = import ./machines/vm { inherit self outputs inputs; };
         Virgo = import ./machines/Virgo { inherit self outputs inputs; };
       };
