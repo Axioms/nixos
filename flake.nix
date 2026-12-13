@@ -7,6 +7,10 @@
       url = "github:furudbat/wayland-vpets";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
+    disko = {
+      url = "github:nix-community/disko/latest";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
+    };
     cachyos-kernel = {
       url = "github:xddxdd/nix-cachyos-kernel/release";
     };
