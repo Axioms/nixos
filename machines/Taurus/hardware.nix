@@ -24,8 +24,8 @@
       ];
       kernelModules = [ ];
     };
-    boot.kernelModules = [ ];
-    boot.extraModulePackages = [ ];
+    kernelModules = [ ];
+    extraModulePackages = [ ];
   };
   nixpkgs.hostPlatform = lib.mkDefault "aarch64-linux";
 }

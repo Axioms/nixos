@@ -10,11 +10,17 @@ let
 in
 {
   imports = [
-    ./hardware-configuration.nix
-    "${builtins.fetchTarball "https://github.com/nix-community/disko/archive/v1.11.0.tar.gz"}/module.nix"
-    ./disk-config.nix
+    ./hardware.nix
+    ./diskio.nix
+    ../../modules/core
     ../../modules/core/buildServer/server.nix
+    ../../users/axiom
+    ../../users/nix-worker
   ];
+
+  nix.settings = {
+    download-buffer-size = 524288000; # 500 MiB
+  };
 
   boot = {
     loader = {
@@ -24,14 +30,13 @@ in
         efiSysMountPoint = "/boot";
       };
     };
-    initrd.systemd.enable = true;
   };
 
   systemd.targets.multi-user.enable = true;
 
   time.timeZone = vars.timezone;
   i18n.defaultLocale = vars.locale;
-
+  system.PrimaryUser = "axiom";
   users = {
     mutableUsers = false;
     users.${vars.username} = {
@@ -69,7 +74,6 @@ in
     enable = true;
     settings = {
       PermitRootLogin = "no";
-      PasswordAuthentication = false;
     };
   };
 
