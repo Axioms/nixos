@@ -5,8 +5,10 @@
   ...
 }:
 {
-  nix.settings = {
-    download-buffer-size = 524288000; # 500 MiB
+  nix = {
+    settings = {
+      download-buffer-size = 524288000; # 500 MiB
+    };
   };
 
   imports = [
