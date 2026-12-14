@@ -10,8 +10,11 @@
       }
     ];
     settings = {
-      PasswordAuthentication = true;
-      AllowUsers = [ "${config.system.PrimaryUser}" ]; # Allows all users by default. Can be [ "user1" "user2" ]
+      PasswordAuthentication = false;
+      AllowUsers = [
+        "${config.system.PrimaryUser}"
+        "nix-worker" # TODO: make variable driven
+      ]; # Allows all users by default. Can be [ "user1" "user2" ]
       UseDns = true;
       X11Forwarding = false;
       PermitRootLogin = "no"; # "yes", "without-password", "prohibit-password", "forced-commands-only", "no"
