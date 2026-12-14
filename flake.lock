@@ -646,11 +646,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1797178666,
-        "narHash": "sha256-3Z1hpW6HXjT5mUnLqBa2wQskO8qV2A4jbywzgA30ldg=",
+        "lastModified": 1797187909,
+        "narHash": "sha256-dKLcRjW5tvcERi01I4iG4ZiR9RGAlizvn4818YDFM/U=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "fe1b3ca5803e0a393ef05638a81f6d7716f2cc1a",
+        "rev": "6cea1c9000165431b756d7c904676863ef6ca60f",
         "type": "github"
       },
       "original": {
@@ -1337,11 +1337,11 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1784951349,
-        "narHash": "sha256-qXmAkRUs6JFIP3E07SjicyDGLp5KAFNU02WXzVZfaVU=",
+        "lastModified": 1797209129,
+        "narHash": "sha256-9n/VmJZYzz+LH2tadWFruwfBZI8D+HExnbeCu5/Qvdc=",
         "ref": "refs/heads/main",
-        "rev": "2491aa523dc48253b61dc5279b99eba640a6d69e",
-        "revCount": 5,
+        "rev": "f12f7c9c919d63ae54f6a3d37b8dea145891071a",
+        "revCount": 7,
         "type": "git",
         "url": "ssh://git@github.com/Axioms/nixos-secrets.git"
       },
@@ -1601,11 +1601,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797154187,
-        "narHash": "sha256-BVqW90mJ2M/7y20ESBygzsmrlbCDmlXAe2D9tbREAAI=",
+        "lastModified": 1797212259,
+        "narHash": "sha256-owhEoFWrLI15Dt1xsWtZ+iDBd4CzAY5841ZTpQO76M8=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "93f08282261c237741f0e05127123e88e8c09443",
+        "rev": "ccce4d72ded1ed2fd1d471dc1f80eab6a89ee059",
         "type": "github"
       },
       "original": {
