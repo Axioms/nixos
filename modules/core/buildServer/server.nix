@@ -26,7 +26,7 @@
     OOMScoreAdjust = 500;
   };
 
-    boot.binfmt.emulatedSystems = [
+  boot.binfmt.emulatedSystems = [
     "x86_64-linux"
   ];
 }

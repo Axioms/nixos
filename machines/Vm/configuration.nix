@@ -29,6 +29,7 @@
   #  qemuGuest.enable = true;
   #  spice-vdagentd.enable = true; # enable copy and paste between host and guest
   #};
+  programs.dconf.enable = true;
   hyprland.settings = {
     monitor = ''
       hl.monitor({output = "Virtual-1", mode = "1920x1080@60", position = "0x0", scale = "1"})

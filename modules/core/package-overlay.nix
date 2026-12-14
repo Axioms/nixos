@@ -58,10 +58,17 @@
         jdk8 = final.openjdk8-bootstrap;
         # cockpit storage module
         udisks2 = prev.udisks2.overrideAttrs (oldAttrs: {
-          configureFlags = oldAttrs.configureFlags ++ (if pkgs.stdenv.hostPlatform.isAarch64 then [] else [
-            "--enable-btrfs"
-            "--enable-lvm2"
-          ]);
+          configureFlags =
+            oldAttrs.configureFlags
+            ++ (
+              if pkgs.stdenv.hostPlatform.isAarch64 then
+                [ ]
+              else
+                [
+                  "--enable-btrfs"
+                  "--enable-lvm2"
+                ]
+            );
         });
 
         jellyfin-desktop = prev.jellyfin-desktop.overrideAttrs (oldAttrs: {
