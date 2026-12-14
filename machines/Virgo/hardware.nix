@@ -57,7 +57,7 @@
 
     kernelModules = [
       "kvm-amd"
-      "kvmfr"
+      #"kvmfr"
     ];
 
     extraModprobeConfig = ''
