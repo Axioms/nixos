@@ -41,7 +41,6 @@
     unrar
     unstable.cloudflare-speed-cli
     unstable.grayjay
-    unstable.openseachest
     unstable.sone
     unstable.streamcontroller
     unstable.wiremix
