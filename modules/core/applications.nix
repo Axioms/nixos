@@ -6,6 +6,8 @@
     curl
     exfatprogs
     fastfetch
+    git
+    just
     linuxHeaders
     multipath-tools
     ncdu
