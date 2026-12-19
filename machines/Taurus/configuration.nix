@@ -73,6 +73,13 @@ in
     firewall.allowedTCPPorts = [ 22 ];
     networkmanager.enable = true;
   };
+
+  tailscale.extraSetFlags = [
+    "--accept-dns=false"
+    "--login-server=https://tailscale.axioms.dev"
+    "--operator=${config.system.PrimaryUser}"
+    "--ssh"
+  ];
   # Disable documentation for minimal install.
   documentation.enable = false;
   system.stateVersion = "24.11";

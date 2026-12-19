@@ -10,11 +10,11 @@ check host=shell("hostname"):
 	nix flake check .#{{host}}
 
 # Format all nix files
-format:
+fmt:
 	nix fmt .
 
 # Lint the code (formatting and statix)
-lint host=shell("hostname"): format
+lint host=shell("hostname"): fmt
 	statix check
 
 # Build the configuration
