@@ -103,7 +103,10 @@
       inherit (self) outputs;
     in
     {
-      formatter.x86_64-linux = inputs.nixpkgs-stable.legacyPackages.x86_64-linux.nixfmt-tree;
+      formatter = {
+        x86_64-linux = inputs.nixpkgs-stable.legacyPackages.x86_64-linux.nixfmt-tree;
+        aarch64-linux = inputs.nixpkgs-stable.legacyPackages.aarch64-linux.nixfmt-tree;
+      };
 
       nixosConfigurations = {
         Aries = import ./machines/Aries { inherit self outputs inputs; };
