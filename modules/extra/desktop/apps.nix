@@ -37,7 +37,7 @@
     statix
     statix
     streamcontroller
-    syncthingtray
+    unstable.syncthingtray
     unrar
     unstable.cloudflare-speed-cli
     unstable.grayjay
