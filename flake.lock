@@ -556,15 +556,16 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1797614658,
-        "narHash": "sha256-ZFuQ/Du5Syac70mo8Lb5ZmAkTex0QDpswQ498CCkbj4=",
+        "lastModified": 1797697201,
+        "narHash": "sha256-mPQa7N8GcSlmsuc/+f4jd74GCC8XwbeGlmQwqp41dqc=",
         "owner": "VirtCode",
         "repo": "hypr-dynamic-cursors",
-        "rev": "244cf683175f43c4144c8131972b810deaa7b977",
+        "rev": "351480247846a390d3f66d962ccc309f3e114e3b",
         "type": "github"
       },
       "original": {
         "owner": "VirtCode",
+        "ref": "pull/177/head",
         "repo": "hypr-dynamic-cursors",
         "type": "github"
       }

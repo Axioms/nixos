@@ -12,6 +12,7 @@
     #storageMode = "local";
     #localStorageDir = ./. + "/secrets/rekeyed/${config.networking.hostName}";
     cacheDir = "/tmp/agenix-rekey/1000";
+    requiredSystemFeatures = [ "agenix-rekey" ];
   };
 
   nix.settings.trusted-users = [ config.system.PrimaryUser ];
