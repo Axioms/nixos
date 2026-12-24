@@ -1028,11 +1028,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798004312,
-        "narHash": "sha256-14XMHI0AMIwbjUWfMGXQaMc+CyQaM0bYI0OCvogiOhQ=",
+        "lastModified": 1798090793,
+        "narHash": "sha256-Jp5vjhhbxkLofz+5g1VrqKh4j8/jy0kByfDxEALPk40=",
         "owner": "nix-community",
         "repo": "nix-vscode-extensions",
-        "rev": "070e60a20d878be786dcc091dc2bfe6b8aaa3deb",
+        "rev": "0a162fe6c1afa612a4b48bcaffa7b488d15f73c0",
         "type": "github"
       },
       "original": {
@@ -1089,11 +1089,11 @@
     },
     "nixpkgs-stable": {
       "locked": {
-        "lastModified": 1797808816,
-        "narHash": "sha256-vJFigjmXHH8iHNqF5rExgZeRZktXNgyxaGLo+jFnY28=",
+        "lastModified": 1797992934,
+        "narHash": "sha256-87L3IbZXHiTMm++tTFFuX8MmiGxnsxYRj16TOZ4z6iw=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "1fbe61b5b2777efca71359c92e61e1a638760997",
+        "rev": "a70507a5bf7d2cf17e49402ec3da4471a4d2867d",
         "type": "github"
       },
       "original": {
@@ -1322,11 +1322,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798014919,
-        "narHash": "sha256-4m/NAlL71jUFV8QtEXgkGdoc/516M5gFCFRbtz29cYs=",
+        "lastModified": 1798101307,
+        "narHash": "sha256-haDRG2CRLc/xHMMx4mXyP+V4gugRZKQ7KT8Dy5EJBPM=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "cbb147b0c1ba528cf4cf888be59d4b236ed0c59f",
+        "rev": "1d4d0e1bdcafcbabe88c47b106d403765008b47e",
         "type": "github"
       },
       "original": {
@@ -1338,11 +1338,11 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1798088437,
-        "narHash": "sha256-c6zCGeBVbByuTyjrNa3YyLklZO+D1q6KdhueVjLbmZg=",
+        "lastModified": 1798090607,
+        "narHash": "sha256-30CiOx6fs7EpxWcek3tkyO9GuP9SXQV/4/4l5QMM5aE=",
         "ref": "refs/heads/main",
-        "rev": "6f66b446f3ef73ee6c348420b43b1791bca1b8c5",
-        "revCount": 10,
+        "rev": "7b444b3107845595c10160e48ea43e818b48135b",
+        "revCount": 11,
         "type": "git",
         "url": "ssh://git@github.com/Axioms/nixos-secrets.git"
       },
@@ -1602,11 +1602,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798070494,
-        "narHash": "sha256-kL++s227tJdg7x/pz6OfDANA9kM/Ysgqd8ps+fnCHGg=",
+        "lastModified": 1798091420,
+        "narHash": "sha256-MH728Bgecfa14uO8Yx29T/C2mbCBAB8uaiDUQ5PBTMM=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "740861e0cf729d9cde7288bb9d2ab403ba21b989",
+        "rev": "d7fd4a6a95de1dace171ea732fd7a32f6d51f1fe",
         "type": "github"
       },
       "original": {
