@@ -1338,11 +1338,11 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1798086982,
-        "narHash": "sha256-DAzeOEJLLoLZ6MBIy7qhpRxNxv3+mZ07FHfy3S5C8po=",
+        "lastModified": 1798088437,
+        "narHash": "sha256-c6zCGeBVbByuTyjrNa3YyLklZO+D1q6KdhueVjLbmZg=",
         "ref": "refs/heads/main",
-        "rev": "310d28668c80cc6aaaa25ca0d12fe62d96591182",
-        "revCount": 9,
+        "rev": "6f66b446f3ef73ee6c348420b43b1791bca1b8c5",
+        "revCount": 10,
         "type": "git",
         "url": "ssh://git@github.com/Axioms/nixos-secrets.git"
       },
