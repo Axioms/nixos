@@ -1,6 +1,11 @@
 { pkgs, config, ... }:
 
 {
+  imports = [
+    ./attic.nix
+    ./garage.nix
+  ];
+
   users.users.nix-worker = {
     openssh.authorizedKeys.keys = [
       "ecdsa-sha2-nistp384 AAAAE2VjZHNhLXNoYTItbmlzdHAzODQAAAAIbmlzdHAzODQAAABhBCsTelaj2QNA0zqbTm64q8Y7NLF91Ec5184hOLgBFKNcfBdXb34Fn5Xp72vxDboyabdvqkg2JA7TLaa2Qkb7FgEQMhIzGPmEOqJC0fc1PrJEqOAWLRbemIArj2dpvdcIZQ== root@Virgo"
