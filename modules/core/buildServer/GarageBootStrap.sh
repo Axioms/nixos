@@ -31,23 +31,23 @@ if GARAGEPACKAGE/bin/garage status | grep -q 'NO ROLE ASSIGNED'; then
 fi
 
 # Check if the attic key exists; if not, import it from Sops secrets
-#if ! GARAGEPACKAGE/bin/garage key info "$(cat garage_attic_key_id_path)" >/dev/null 2>&1; then
-#  GARAGEPACKAGE/bin/garage key import \
-#    "$(cat garage_attic_key_id_path)" \
-#    "$(cat garage_attic_secret_key_path)" \
-#    -n attic \
-#    --yes
-#fi
+if ! GARAGEPACKAGE/bin/garage key info "$(cat garage_attic_key_id_path)" >/dev/null 2>&1; then
+  GARAGEPACKAGE/bin/garage key import \
+    "$(cat garage_attic_key_id_path)" \
+    "$(cat garage_attic_secret_key_path)" \
+    -n attic \
+    --yes
+fi
 
 # Ensure the 'attic' bucket exists
-#if ! GARAGEPACKAGE/bin/garage bucket info attic >/dev/null 2>&1; then
-#  GARAGEPACKAGE/bin/garage bucket create attic
-#fi
+if ! GARAGEPACKAGE/bin/garage bucket info attic >/dev/null 2>&1; then
+  GARAGEPACKAGE/bin/garage bucket create attic
+fi
 
 # Grant read, write, and owner permissions on the 'attic' bucket to the imported key
-#GARAGEPACKAGE/bin/garage bucket allow \
-#  --read \
-#  --write \
-#  --owner \
-#  attic \
-#  --key "$(cat garage_attic_key_id_path)"
+GARAGEPACKAGE/bin/garage bucket allow \
+  --read \
+  --write \
+  --owner \
+  attic \
+  --key "$(cat garage_attic_key_id_path)"
