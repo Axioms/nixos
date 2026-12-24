@@ -21,6 +21,7 @@ in
 
   nix.settings = {
     download-buffer-size = 524288000; # 500 MiB
+    extra-system-features = [ "agenix-rekey" ];
   };
 
   boot = {

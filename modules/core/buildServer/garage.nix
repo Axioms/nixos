@@ -12,22 +12,24 @@ let
   garageZone = "est1";
   garageCapacity = "100G";
 
-  garageBootstrap = pkgs.writeShellScript "garage-bootstrap" (builtins.replaceStrings
-              [
-                "GARAGEPACKAGE"
-                "garageZone"
-                "garageCapacity"
-                "garage_attic_key_id_path"
-                "garage_attic_secret_key_path"
-              ]
-              [
-                "${config.services.garage.package}"
-                "${garageZone}"
-                "${garageCapacity}"
-                "${config.age.secrets.garage_attic_key_id.path}"
-                "${config.age.secrets.garage_attic_secret_key.path}"
-              ]
-              (builtins.readFile ./GarageBootstrap.sh));
+  garageBootstrap = pkgs.writeShellScript "garage-bootstrap" (
+    builtins.replaceStrings
+      [
+        "GARAGEPACKAGE"
+        "garageZone"
+        "garageCapacity"
+        "garage_attic_key_id_path"
+        "garage_attic_secret_key_path"
+      ]
+      [
+        "${config.services.garage.package}"
+        "${garageZone}"
+        "${garageCapacity}"
+        "${config.age.secrets.garage_attic_key_id.path}"
+        "${config.age.secrets.garage_attic_secret_key.path}"
+      ]
+      (builtins.readFile ./GarageBootStrap.sh)
+  );
 in
 {
   options = {
@@ -35,12 +37,12 @@ in
       type = lib.types.listOf lib.types.str;
     };
   };
-  users.users.garage = {
-    isSystemUser = true;
-    group = "garage";
-    description = "Garage object storage service";
-  };
   config = {
+    users.users.garage = {
+      isSystemUser = true;
+      group = "garage";
+      description = "Garage object storage service";
+    };
     users.groups.garage = { };
 
     age.secrets = {
@@ -76,7 +78,7 @@ in
     };
     services.garage = {
       enable = true;
-      package = pkgs.garage;
+      package = pkgs.garage_2;
       logLevel = "info";
 
       settings = {
@@ -112,6 +114,18 @@ in
       forceSSL = true;
       enableACME = true;
       acmeRoot = null;
+      listen = [
+        {
+          addr = "100.64.0.1";
+          port = 443;
+          ssl = true;
+        }
+        {
+          addr = "100.64.0.1";
+          port = 80;
+          ssl = false;
+        }
+      ];
       locations."/" = {
         proxyPass = "http://127.0.0.1:3900";
         extraConfig = ''

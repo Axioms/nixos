@@ -27,7 +27,7 @@
             jnoortheen.nix-ide
             nefrob.vscode-just-syntax
             pkief.material-icon-theme
-            sumneko.lua
+            #sumneko.lua
             tinkertrain.theme-panda
           ];
 
