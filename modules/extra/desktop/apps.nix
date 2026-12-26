@@ -45,7 +45,6 @@
     unstable.streamcontroller
     unstable.wiremix
     usbutils
-    usbeehive
     veracrypt
     vesktop
     wl-clicker

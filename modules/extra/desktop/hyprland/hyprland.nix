@@ -48,7 +48,7 @@
         nwg-look
         rose-pine-hyprcursor
         shared-mime-info
-        unstable.waytator
+        waytator
         wl-clipboard
       ]
       ++ [
