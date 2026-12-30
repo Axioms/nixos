@@ -35,11 +35,15 @@ if hl.plugin.dynamic_cursors ~= nil then
                     nearest = false,
                     enabled = true,
                     resolution = -1,
-                    fallback = "none"
+                    fallback = "default"
                 }
             }
+        },
+        cursor = {
+            no_hardware_cursors = 1
         }
-    })
+    }
+)
 
     -- apply a 90° offset in rotate mode to the text shape
     hl.plugin.dynamic_cursors.shape_rule { shape = "text", rotate = { offset = 90.0 } }
