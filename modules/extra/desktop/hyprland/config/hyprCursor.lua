@@ -35,7 +35,7 @@ if hl.plugin.dynamic_cursors ~= nil then
                     nearest = false,
                     enabled = true,
                     resolution = -1,
-                    fallback = "default"
+                    fallback = "none"
                 }
             }
         }
