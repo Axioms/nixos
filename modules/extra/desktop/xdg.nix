@@ -55,7 +55,7 @@
           common."org.freedesktop.impl.portal.Secret" = [ "kwallet" ];
           common."org.freedesktop.impl.portal.ScreenCast" = [ "hyprland" ];
           common."org.freedesktop.impl.portal.Screenshot" = [ "hyprland" ];
-          common."org.freedesktop.portal.FileChooser" = [ "kde" ];
+          common."org.freedesktop.impl.portal.FileChooser" = [ "kde" ];
 
           kde = {
             default = [
