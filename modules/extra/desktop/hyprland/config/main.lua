@@ -16,8 +16,8 @@ require("config/keybinds")
 require("config/lookAndFeel")
 require("config/windowRules")
 require("config/permissions")
-require("config/hyprCursor")
 require("config/disablehdr")
+require("config/hyprCursor")
 ----------------
 ----  MISC  ----
 ----------------
