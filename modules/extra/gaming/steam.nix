@@ -73,6 +73,7 @@ in
       lsfg-vk-ui
       steam-devices-udev-rules
       unstable.protonup-qt
+      steamtinkerlaunch
     ];
     systemd.services.steam-setuid = lib.mkIf config.steam.enable.vr {
       enable = true;
