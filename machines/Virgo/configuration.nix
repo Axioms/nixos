@@ -36,6 +36,7 @@
     ../../modules/extra/desktop/plasma
     ../../modules/extra/desktop/hyprland
     ../../modules/extra/development
+    ../../modules/extra/gaming/lutris.nix
     ../../modules/extra/gaming/steam.nix
     ../../modules/extra/gaming/sunshine.nix
     ../../modules/extra/gaming/moonlight.nix
