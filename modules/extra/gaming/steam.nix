@@ -61,6 +61,7 @@ in
           lsfg-vk
           lsfg-vk-ui
           steam-devices-udev-rules
+          xxhash
         ];
       };
     };
