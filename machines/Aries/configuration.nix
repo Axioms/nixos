@@ -83,6 +83,10 @@
     "${pkgs.thunderbird-latest}/bin/thunderbird"
     "tail-tray &"
     "localsend_app --hidden &"
+    # Fix dynamic cursor showing 2 cursors remove once upstream fixed
+    "hyprctl eval \\\"hl.config({plugin = {dynamic_cursors ={enabled = false}}})\\\" && hyprctl eval \\\"local pos = hl.get_cursor_pos();hl.dispatch(hl.dsp.cursor.move({x=0,y=0}));hl.dispatch(hl.dsp.cursor.move(pos))\\\" && hyprctl eval \\\"hl.config({plugin = {dynamic_cursors ={enabled = true}}})\\\""
+
+
   ];
 
   # Open ports in the firewall.

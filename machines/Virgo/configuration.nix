@@ -123,6 +123,8 @@
       "sleep 100 && python ~/Documents/git/streamdeck-pipewire/SwitchSink.py SinkToSink"
       "sleep 15 && streamcontroller -b"
       "localsend_app --hidden &"
+      # Fix dynamic cursor showing 2 cursors remove once upstream fixed
+      "hyprctl eval \\\"hl.config({plugin = {dynamic_cursors ={enabled = false}}})\\\" && hyprctl eval \\\"local pos = hl.get_cursor_pos();hl.dispatch(hl.dsp.cursor.move({x=0,y=0}));hl.dispatch(hl.dsp.cursor.move(pos))\\\" && hyprctl eval \\\"hl.config({plugin = {dynamic_cursors ={enabled = true}}})\\\""
     ];
   };
 
