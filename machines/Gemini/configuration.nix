@@ -8,9 +8,27 @@
 {
   imports = [
     ./hardware.nix
+    ../../modules/core
+    ../../users/axiom
+    ../../users/nix-worker
   ];
-  boot.loader.systemd-boot.enable = true;
-  boot.loader.efi.canTouchEfiVariables = true;
+  boot = {
+    loader = {
+      systemd-boot.enable = true;
+      efi = {
+        canTouchEfiVariables = true;
+        efiSysMountPoint = "/boot";
+      };
+    };
+  };
+
+  nix.settings = {
+    download-buffer-size = 524288000; # 500 MiB
+    extra-system-features = [ "agenix-rekey" ];
+  };
+
+    systemd.targets.multi-user.enable = true;
+  system.PrimaryUser = "axiom";
 
   networking.hostName = "Gemini";
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
@@ -34,7 +52,12 @@
       #  thunderbird
     ];
   };
-
+  tailscale.extraSetFlags = [
+    "--accept-dns=false"
+    "--login-server=https://tailscale.axioms.dev"
+    "--operator=${config.system.PrimaryUser}"
+    "--ssh"
+  ];
   system.stateVersion = "26.11";
 
 }
